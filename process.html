@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Process — SALMA HANI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;600&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#dfc2a2",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#57432b",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#dfc2a2",
+                        "on-primary": "#3f2d16",
+                        "on-primary-container": "#46331c",
+                        "background": "#131313",
+                        "on-secondary-container": "#b9b9b4",
+                        "tertiary-fixed": "#e4e2e1",
+                        "error": "#ffb4ab",
+                        "secondary": "#c7c7c2",
+                        "on-secondary": "#30312e",
+                        "surface-variant": "#353535",
+                        "secondary-fixed": "#e3e3de",
+                        "on-tertiary-container": "#373636",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-primary-fixed": "#281805",
+                        "tertiary-container": "#a19f9f",
+                        "secondary-fixed-dim": "#c7c7c2",
+                        "primary-fixed-dim": "#dfc2a2",
+                        "surface-container-high": "#2a2a2a",
+                        "on-surface": "#e5e2e1",
+                        "on-background": "#e5e2e1",
+                        "outline": "#9a8f84",
+                        "inverse-on-surface": "#313030",
+                        "inverse-primary": "#715a40",
+                        "surface-container-highest": "#353535",
+                        "on-tertiary": "#303030",
+                        "surface-bright": "#393939",
+                        "primary-fixed": "#fcddbc",
+                        "on-secondary-fixed": "#1b1c19",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-surface-variant": "#d1c4b9",
+                        "surface-dim": "#131313",
+                        "on-secondary-fixed-variant": "#464744",
+                        "primary-container": "#b69b7d",
+                        "surface": "#131313",
+                        "secondary-container": "#484946",
+                        "inverse-surface": "#e5e2e1",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "outline-variant": "#4e453d",
+                        "tertiary": "#c8c6c5",
+                        "surface-container": "#20201f",
+                        "surface-container-low": "#1c1b1b",
+                        "error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0rem",
+                        "lg": "0rem",
+                        "xl": "0rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter-grid": "2rem",
+                        "stack-lg": "4rem",
+                        "stack-md": "2rem",
+                        "stack-xl": "8rem",
+                        "margin-page": "5vw",
+                        "stack-sm": "1rem"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Noto Serif"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Noto Serif"],
+                        "headline-md": ["Noto Serif"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "300"}],
+                        "headline-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "headline-md": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.15em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        ::-webkit-scrollbar {
+            height: 2px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #dfc2a2;
+        }
+        .horizontal-scroll-container {
+            -ms-overflow-style: none;
+            scrollbar-width: thin;
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            background: rgba(26, 26, 26, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary/30 font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-black/40 backdrop-blur-xl border-b border-orange-200/10 shadow-[0_4px_30px_rgba(0,0,0,0.1)]">
+<div class="flex justify-between items-center px-[5vw] py-6 w-full">
+<span class="text-xl font-serif tracking-[0.3em] text-orange-200">SALMA HANI</span>
+<div class="hidden md:flex gap-12 items-center font-serif tracking-widest uppercase text-xs">
+<a class="text-neutral-400 hover:text-orange-200 transition-colors duration-500 cursor-pointer transition-opacity duration-300 active:opacity-60" href="index.html">Portfolio</a>
+<a class="text-orange-200 border-b border-orange-200 pb-1 cursor-pointer transition-opacity duration-300 active:opacity-60" href="process.html">Process</a>
+<a class="text-neutral-400 hover:text-orange-200 transition-colors duration-500 cursor-pointer transition-opacity duration-300 active:opacity-60" href="about.html">About</a>
+<a class="text-neutral-400 hover:text-orange-200 transition-colors duration-500 cursor-pointer transition-opacity duration-300 active:opacity-60" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-orange-200/80 cursor-pointer" data-icon="menu">menu</span>
+</div>
+</div>
+</nav>
+<main class="pt-32 min-h-screen">
+<!-- Hero Intro -->
+<section class="px-[5vw] mb-stack-xl max-w-4xl">
+<p class="font-label-caps text-label-caps text-primary mb-6">STUDIO JOURNALS</p>
+<h1 class="font-headline-lg text-headline-lg text-on-background mb-stack-md italic">The alchemy of quiet form.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                A visual dialogue between intention and materiality. Every piece begins as a whisper—a charcoal line on raw linen, a calculated shadow, or the tactile resistance of hand-mixed pigments.
+            </p>
+</section>
+<!-- Horizontal Scroll Section -->
+<section class="w-full relative overflow-hidden mb-stack-xl">
+<div class="flex overflow-x-auto gap-gutter-grid px-[5vw] pb-12 horizontal-scroll-container snap-x snap-mandatory">
+<!-- Stage 01: Ideation -->
+<div class="flex-none w-[85vw] md:w-[45vw] snap-center">
+<div class="relative aspect-[3/4] mb-8 overflow-hidden bg-surface-container">
+<img alt="Ideation Sketch" class="w-full h-full object-cover grayscale opacity-80 hover:scale-105 transition-transform duration-700" data-alt="A close-up photograph of a minimalist artist's sketchbook laying on a dark, weathered wooden desk. Delicate, abstract charcoal strokes and fine pencil lines depict organic, fluid shapes against a creamy, textured paper background. The lighting is low and cinematic, with a soft amber glow highlighting the grainy texture of the paper and the dust particles in the air. The overall mood is intimate, quiet, and deeply focused on the moment of creation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWoZe-Y3ol6QfVuU5onJc7xQcqh9K1PtMKJCOh8opb0n9LIJFnm4GRwZO0xr85_j-uSV8Zg7KNIG7lMr8s5zktSzU3V72b_0geP7T3O7D9DEgzP74X7dkoc1KJGZisjGYRwRvm54UfQQyFDw-xbfjBbrhQcnFtdGVWtCcI9ZTdUlORUqfgt5SpV4gwCXTD1LEOZmgTqLBZHG8QlrgwIwUWs3v-DGwqkGO02DNkuT8AaPvf_9ycDdKDy82cf29dfGjBg4s5fxfrf8U1"/>
+<div class="absolute bottom-6 left-6 font-label-caps text-label-caps text-on-background bg-black/60 px-4 py-2 backdrop-blur-md">
+                            01 / IDEATION
+                        </div>
+</div>
+<div class="max-w-md">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4 italic">Tracing the Unseen</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Initial charcoal sketches on heavy-grain paper. Here, the focus is purely on the weight of the curve and the tension between negative space.
+                        </p>
+</div>
+</div>
+<!-- Stage 02: Materiality -->
+<div class="flex-none w-[85vw] md:w-[45vw] snap-center">
+<div class="relative aspect-[3/4] mb-8 overflow-hidden bg-surface-container">
+<img alt="Texture Detail" class="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-700" data-alt="An extreme macro photograph showcasing the intricate texture of hand-applied oil paint and cold wax on a canvas. The surface is a landscape of earthy ochre and deep obsidian tones, with subtle gold leaf fragments catching a soft, directional light. The lighting emphasizes the high peaks and valleys of the impasto technique, creating a dramatic interplay of shadow and light. The aesthetic is luxurious, tactile, and minimalist, focusing on the raw beauty of art materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOkypWETTMdU-0zxnTNL3yVAjTxPh2k4-np-cEgdt6KphMG5SpqTXn24CHnV7y210Q1nyBSG4hqTNBsRXYi3OpHxOy3eGLP1OAFcwh8QVarVolUe0XVdFhbAHNjndqo8tv7GyqaywwTBkm410DuCJuaH52FFo9gpEXifdEyWIeiqm36dCzsAMhIo894pePCPRaRlQHX6p4WxoFK2s7bwFRONIOOnpgRtANznan-zTckUStGgvZv2JCX-V05ohUvGACAV_3EJ_3A_5I"/>
+<div class="absolute bottom-6 left-6 font-label-caps text-label-caps text-on-background bg-black/60 px-4 py-2 backdrop-blur-md">
+                            02 / MATERIALITY
+                        </div>
+</div>
+<div class="max-w-md">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4 italic">The Tactile Language</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Sourcing earth pigments and mixing them with cold wax. The surface is built up in layers, then partially excavated to reveal the history beneath.
+                        </p>
+</div>
+</div>
+<!-- Stage 03: The Studio -->
+<div class="flex-none w-[85vw] md:w-[65vw] snap-center">
+<div class="relative aspect-video mb-8 overflow-hidden bg-surface-container">
+<img alt="Studio Environment" class="w-full h-full object-cover opacity-70 hover:scale-105 transition-transform duration-700" data-alt="A wide-angle, editorial shot of a high-end, minimalist artist studio at dusk. Large, floor-to-ceiling windows reveal a soft, dark city silhouette, while the interior is bathed in warm, focused spotlighting. Several large-scale abstract canvases lean against charcoal-colored walls, illuminated by precise gallery lighting. The space is uncluttered, featuring a single heavy concrete table covered in neatly arranged tools and pigments. The atmosphere is serene, professional, and evocative of deep artistic contemplation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ8Ih_IuqPJN4e1Yjf_dyuXxRf-J-reFgJk5pZxkYq0HRPJigpM_UjDNVUMZpei0UL0YguaNXS4T-7ff4F3hYgUfRnziWmI02n0IVFjCHBMlkRzNv6zYkSrvh5LbsXbrXRpIMrUqcW_HfG7eDfYKiUJCbp4mUtLg_37CTrBRecIhogitMJVSsd8ZitQNGLeZkvfaXKwirNqVImI5SX8nWUhlq90HbiAwvp-F9jbLIIhW4PNiRTyafGgvfkgAsYNHD1zoxfSaBA-4a6"/>
+<div class="absolute bottom-6 left-6 font-label-caps text-label-caps text-on-background bg-black/60 px-4 py-2 backdrop-blur-md">
+                            03 / THE LENS
+                        </div>
+</div>
+<div class="max-w-2xl">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4 italic">Quiet Architecture</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            My studio serves as a vacuum—a place where the noise of the outside world is stripped away, leaving only the work. It is where scale is tested and light becomes a medium itself.
+                        </p>
+</div>
+</div>
+<!-- Stage 04: Refinement -->
+<div class="flex-none w-[85vw] md:w-[45vw] snap-center mr-[5vw]">
+<div class="relative aspect-[3/4] mb-8 overflow-hidden bg-surface-container">
+<img alt="Detail Shot" class="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-700" data-alt="A sophisticated close-up of a finished art piece, highlighting the interaction between a deep black void and a thin, precise line of shimmering gold leaf. The lighting is dramatic, coming from the side to create deep shadows and a brilliant specular highlight on the gold. The texture of the linen canvas is visible under the matte black paint. The image exudes a sense of expensive restraint and high-end curation, fitting a luxury art gallery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJQ_GgVtZ63IsisYn7V5svYqnYkd5UX3Wt4hu9dLXTvzA47L3oN7xWblNTaDT29usRdvyXgjpvB6dS3h8dfZXTfXgoVyiabW7-Btj_i8Ts4ukoB0BaMqbEA5WwSP71br6_2yxCg-rribFYVzb6YhjW2u7RagjvgWg6M8ONs3xgOWt0KRwxpsivNqSJmDZ_vvQ2PjwYjccHfierIL48IqkB3OkPkkOmvhnS7BDgXhFNv3P738Iq9_0INidlf5vo01rvz9BHUjmaZZQa"/>
+<div class="absolute bottom-6 left-6 font-label-caps text-label-caps text-on-background bg-black/60 px-4 py-2 backdrop-blur-md">
+                            04 / REFINEMENT
+                        </div>
+</div>
+<div class="max-w-md">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4 italic">The Final Breath</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            The intervention of gold or silk—elements that demand precision. This final layer defines the movement and secures the emotional weight of the piece.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Intimate Quote Section -->
+<section class="px-[5vw] mb-stack-xl flex flex-col md:flex-row justify-center items-center py-stack-lg border-y border-white/5">
+<div class="max-w-3xl text-center">
+<span class="material-symbols-outlined text-primary/40 text-4xl mb-6" data-icon="format_quote">format_quote</span>
+<h2 class="font-headline-md text-headline-md text-on-background italic mb-8">
+                    "Art is not just the result of a process, it is the debris of a struggle between the hand and the soul."
+                </h2>
+<p class="font-label-caps text-label-caps text-primary">— SALMA HANI</p>
+</div>
+</section>
+<!-- Contact/Inquiry CTA -->
+<section class="px-[5vw] mb-stack-xl text-center">
+<div class="inline-block border border-primary/30 p-12 hover:border-primary transition-colors duration-700">
+<p class="font-label-caps text-label-caps text-primary mb-6">STUDIO VISITS</p>
+<h3 class="font-headline-sm text-headline-sm mb-8">Inquire about the private collection</h3>
+<a class="inline-flex items-center gap-4 px-8 py-4 border border-primary text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-all duration-500" href="#">
+                    REQUEST ACCESS
+                    <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-orange-200/5 bg-[#1A1A1A]">
+<div class="flex flex-col md:flex-row justify-between items-center px-[5vw] py-12 gap-8 font-serif text-[10px] tracking-widest uppercase">
+<div class="text-neutral-600">
+                © 2024 SALMA HANI — PRIVATE COLLECTION
+            </div>
+<div class="flex gap-10">
+<a class="text-neutral-600 hover:text-orange-200/80 transition-colors duration-500 ease-in-out" href="#">Instagram</a>
+<a class="text-neutral-600 hover:text-orange-200/80 transition-colors duration-500 ease-in-out" href="#">Inquire</a>
+<a class="text-neutral-600 hover:text-orange-200/80 transition-colors duration-500 ease-in-out" href="#">Legal</a>
+</div>
+</div>
+</footer>
+</body></html>
